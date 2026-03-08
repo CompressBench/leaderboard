@@ -1,6 +1,8 @@
 import { fetchLeaderboard } from "@/lib/api";
 import { LeaderboardClient } from "@/components/leaderboard-client";
 
+export const dynamic = "force-dynamic";
+
 export default async function Home() {
   let entries: Awaited<ReturnType<typeof fetchLeaderboard>>["entries"] = [];
   let total = 0;
